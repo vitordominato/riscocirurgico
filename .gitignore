@@ -1,0 +1,14 @@
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Editores
+.vscode/
+.idea/
+
+# Netlify
+.netlify/
+
+# Dependências (não há build, mas por garantia)
+node_modules/
